@@ -1,0 +1,16 @@
+name: Malibu AI Review
+description: Run AI prompts and PR summaries against Malibu (https://api.malibu.tech/v1)
+inputs:
+  api_key:
+    description: Malibu API Key (https://malibu.tech/console/keys/?ref=ghaction)
+    required: true
+  model:
+    description: Malibu model ID
+    required: false
+    default: deepseek/deepseek-v4.1-flash
+  prompt:
+    description: Prompt text
+    required: true
+runs:
+  using: node20
+  main: src/index.mjs
